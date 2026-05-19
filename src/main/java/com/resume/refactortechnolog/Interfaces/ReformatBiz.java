@@ -1,4 +1,10 @@
 package com.resume.refactortechnolog.Interfaces;
 
-public interface ReformatBiz {
+import java.io.File;
+
+public interface ReformatBiz extends Reformat  {
+
+    @Override
+    void reformat(File file);
+
 }

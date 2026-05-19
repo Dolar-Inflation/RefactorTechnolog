@@ -1,4 +1,9 @@
 package com.resume.refactortechnolog.Interfaces;
 
-public interface ReformatDoc {
+import java.io.File;
+
+public interface ReformatDoc extends Reformat{
+
+    void reformat(File file);
+
 }

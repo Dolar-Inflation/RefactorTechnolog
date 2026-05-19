@@ -1,10 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html xmlns:th="http://www.thymeleaf.org">
 <head>
-  <meta charset="UTF-8">
-  <title>$Title$</title>
+    <meta charset="UTF-8">
+    <title>Reformat Document</title>
 </head>
 <body>
-$END$
+
+<h2>Форматирование документа</h2>
+
+<form th:action="@{/upload}" method="post" enctype="multipart/form-data">
+
+    <label>Выберите файл:</label><br>
+    <input type="file" name="file" required><br><br>
+
+    <label>Тип форматирования:</label><br>
+    <select name="type">
+        <option value="formatBiz">Bizerba</option>
+        <option value="formatDoc">DOCX</option>
+    </select><br><br>
+
+    <button type="submit">Отправить</button>
+</form>
+
 </body>
 </html>
